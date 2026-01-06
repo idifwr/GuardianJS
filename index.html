@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GuardianJS Demo</title>
+    <style>
+        body { font-family: sans-serif; padding: 40px; line-height: 1.6; }
+        .box { border: 1px solid #ccc; padding: 20px; border-radius: 8px; }
+        code { background: #f4f4f4; padding: 2px 5px; }
+    </style>
+</head>
+<body>
+    <h1>GuardianJS Ethical Tool</h1>
+    <div class="box">
+        <h3>XSS Protection Demo</h3>
+        <input type="text" id="userInput" placeholder="Enter <script>alert(1)</script>">
+        <button onclick="displayInput()">Sanitize & Post</button>
+        <p>Output: <span id="output"></span></p>
+    </div>
+
+    <script src="src/guardian.js"></script>
+    <script>
+        function displayInput() {
+            const input = document.getElementById('userInput').value;
+            // Using the ethical script to protect the page
+            const clean = GuardianJS.sanitizeInput(input);
+            document.getElementById('output').innerHTML = clean;
+        }
+    </script>
+</body>
+</html>

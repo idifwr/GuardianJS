@@ -1,0 +1,8 @@
+{
+  "name": "guardian-js",
+  "version": "1.0.0",
+  "description": "Ethical security utility library",
+  "main": "src/guardian.js",
+  "author": "YourName",
+  "license": "MIT"
+}
